@@ -1,0 +1,21 @@
+CREATE DATABASE IF NOT EXISTS manos_de_diosa;
+USE manos_de_diosa;
+
+CREATE TABLE IF NOT EXISTS users (
+  id BIGINT NOT NUL,
+  name VARCHAR(50) NOT NULL,
+  lastname VARCHAR(50) NOT NULL,
+  username VARCHAR(50) NOT NULL,
+  email VARCHAR(100) NOT NULL,
+  password VARCHAR(255) NOT NULL,
+  phone VARCHAR(20) DEFAULT NULL,
+  avatar VARCHAR(255) DEFAULT NULL,
+  adminRole TINYINT(1) DEFAULT 0,
+  created_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+  reset_code INT DEFAULT NULL,
+  reset_code_expires DATETIME DEFAULT NULL,
+  publicIdAvatar VARCHAR(50) DEFAULT NULL,
+  PRIMARY KEY (id),
+  UNIQUE KEY username (username),
+  UNIQUE KEY email (email)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
