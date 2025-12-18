@@ -13,6 +13,7 @@ El backend está desarrollado siguiendo buenas prácticas de arquitectura, con u
 ---
 ## 🚀 Características Principales
 
+- ✅ **Lenguaje** JavaScript
 - ✅ **Autenticación segura** con JWT (JSON Web Tokens)
 - ✅ **Gestión de usuarios** con validación y recuperación de contraseña
 - ✅ **Sistema de roles** (usuario regular y administrador)
