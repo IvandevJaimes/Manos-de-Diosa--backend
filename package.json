@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "backend manos-de-diosa",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+   "dev": "node --env-file=.env src/index.js",
+    "build": "esbuild src/index.js --bundle --outfile=dist/index.cjs --platform=node  --target=node18 --minify",
+    "start": "node --env-file=.env dist/index.cjs"
+  },
+  "keywords": [
+    "backend",
+    "manos-de-diosa"
+  ],
+  "author": "ivanjaimes.dev",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.8.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "file-type": "^21.1.0",
+    "i18n": "^0.15.3",
+    "joi": "^18.0.1",
+    "joi-i18n": "^13.1.4",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.15.3",
+    "nodemailer": "^7.0.10",
+    "nodemailer-mjml": "^1.6.0"
+  }
+}
